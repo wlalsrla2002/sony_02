@@ -47,6 +47,8 @@ header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid v
 .metric b{display:block;font-size:clamp(28px,3.2vw,38px);font-weight:800;letter-spacing:-.02em;line-height:1.25;color:var(--ink)}
 .metric span{font-size:15px;color:var(--ink-3)}
 
+.photo{float:right;width:220px;height:auto;margin:4px 0 24px 40px;border-radius:14px;border:1px solid var(--line)}
+
 /* 주요 프로젝트 */
 .project{display:grid;grid-template-columns:1.25fr 1.25fr .6fr;gap:40px;padding:34px 0;border-top:1px solid var(--line)}
 h2+.project{margin-top:24px;border-top:2px solid var(--ink)}
@@ -95,6 +97,7 @@ footer p{font-size:14px;color:#bdbdbd}
 @media(max-width:960px){
   .project{grid-template-columns:1fr 1fr;gap:20px 32px}
   .skill{grid-column:2}
+  .photo{width:170px;margin-left:28px}
   .plan{grid-template-columns:1fr;gap:20px}
 }
 /* 모바일 */
@@ -105,7 +108,8 @@ footer p{font-size:14px;color:#bdbdbd}
   .nav{flex-wrap:wrap;gap:6px 12px;padding-top:10px;padding-bottom:10px}
   .nav .btn{margin-left:auto}
   .menu{order:3;width:100%;margin:0;gap:18px;font-size:14px}
-  .hero{padding:48px 0 44px}
+  .hero{padding:40px 0 44px}
+  .photo{float:none;display:block;width:120px;margin:0 0 20px}
   .first{font-size:18px}
   .metrics .wrap,.split,.project,.group{grid-template-columns:1fr}
   .metric,.metric:first-child{padding:16px 0}
