@@ -1,0 +1,54 @@
+/* 포트폴리오 페이지를 인쇄할 때만 적용됩니다 */
+@page{size:A4;margin:9mm 12mm}
+:root{--gap:5px}
+body{font-size:10.5pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+header,.btns,footer .btn{display:none}
+.wrap{max-width:none;padding:0}
+section,.hero{padding:13px 0}
+.alt{background:none}
+h1{font-size:25pt}
+h2{font-size:16pt;break-after:avoid}
+.prose,.intro{max-width:none}
+.intro{margin-top:8px}
+.role{font-size:9.5pt;margin-bottom:5px}
+.first,.sub-title{font-size:11.5pt}
+.metrics .wrap{grid-template-columns:repeat(3,1fr)}
+.metric,.metric:first-child{padding:9px 12px}
+.metric+.metric{border-top:0;border-left:1px solid var(--line)}
+.metric b{font-size:17pt}
+.metric span,.kpi-note,.client,.item h4 span{font-size:9.5pt}
+.split,.group{grid-template-columns:125px 1fr;gap:16px}
+.project{grid-template-columns:1.2fr 1.3fr .65fr;gap:16px;padding:11px 0;break-inside:avoid}
+.skill{grid-column:auto}
+h2+.project,h2+.group{margin-top:8px}
+.project h3,.item h3,.item h4,.group>h3,.plan h3{font-size:11pt}
+.kpi{font-size:17pt;margin-top:4px}
+.project h4,thead th,td small,.note{font-size:9pt}
+.project h4{margin-bottom:2px}
+.project li,.item p,.plan p,table{font-size:10pt;line-height:1.45}
+.project li{padding-top:1px;padding-bottom:1px}
+.work li::before{top:8px}
+table{margin:10px 0}
+th,td{padding:6px 10px 6px 0}
+tbody th{font-size:10pt}
+tr,.item,.plan>div{break-inside:avoid}
+.plan{grid-template-columns:1fr 1fr 1.35fr;gap:16px}
+.note{margin-top:8px}
+.group{padding:8px 0;break-inside:avoid}
+.item+.item{margin-top:6px}
+footer{background:none;color:var(--ink);padding:8px 0;border-top:1px solid var(--line)}
+.mail{font-size:11pt}
+#proposal{break-before:page;padding-top:0}
+.sub-title{margin:0 0 5px;break-after:avoid}
+.group{padding:6px 0}
+.group .item+.item{margin-top:4px}
+section{padding:9px 0}
+footer .wrap{padding:0}
+footer p{display:none}
+.item p,.plan p,table{line-height:1.4}
+.group:last-child p{display:inline;margin-right:14px}
+.item p b{width:auto;margin-right:4px}
+#media .split>div{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#media .item+.item{margin-top:0}
+th,td{padding-top:4px;padding-bottom:4px}
+footer{padding:4px 0}
